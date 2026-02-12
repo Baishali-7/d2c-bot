@@ -1,16 +1,32 @@
-# React + Vite
+# 🤖 AI Loss Prevention Bot – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## This platform automates the entire direct-to-consumer (D2C) e-commerce lifecycle, from website creation to order fulfillment and customer service. Our system automates online store setup, inventory management, payment processing, and shipping, enabling brands to sell directly to their customers with ease.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ⚡ **Pure Tailwind CSS**
+- 🧩 Modular React components
+- 🎨 Modern dark UI with gradients & glow effects
+- 📱 Fully responsive (mobile → desktop)
+- 🧠 AI / SaaS–style layout optimized for conversions
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+- **React** (JSX)
+- **Tailwind CSS**
+- **Lucide React Icons**
+- **Vite / Next.js** (works with either)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+---
+
+## 🚀 Getting Started
+
+```bash
+npm install
+
+npm run dev
+```
